@@ -19,3 +19,11 @@
     Level 2: Middle of the Pyramid - "Policies and Procedures": This level is like the walls and roof of your treehouse. It involves creating policies and procedures that guide how you and your friends should use and access the treehouse. For example, you might have rules about who can enter the treehouse, when they can do so, and how they should behave inside. In SOC2, Level 2 focuses on documenting and implementing policies and procedures that govern how your organization handles security, privacy, and compliance matters.
 
     Level 3: Top of the Pyramid - "Monitoring and Testing": This level is like having a lookout stationed on top of your treehouse to keep an eye out for any potential threats. Just like the lookout ensures the security of the treehouse by monitoring and testing, SOC2 Level 3 involves ongoing monitoring, testing, and auditing of your security controls and policies to ensure they are effective and compliant with industry standards.
+
+
+### I Watched this Video
+
+[Security Audits](https://www.youtube.com/watch?v=FrzpyLZYKxo)
+
+
+### Things I Want to Know
